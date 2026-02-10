@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A股财报速读工具 - 3分钟读懂一份财报，专业风险提示，投资决策利器">
+    <title>A股财报速读工具 - 法律投资智库</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="../index.html" class="logo">
+                <span class="logo-icon">⚖️</span>
+                <span class="logo-text">法律投资智库</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="../index.html#products">产品</a></li>
+                <li><a href="../index.html#value">价值</a></li>
+                <li><a href="../index.html#pricing">定价</a></li>
+                <li><a href="../index.html#faq">FAQ</a></li>
+                <li><a href="../index.html#contact" class="btn btn-nav">联系我们</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="菜单">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 产品详情 -->
+    <section class="product-detail">
+        <div class="container">
+            <div class="product-header">
+                <div class="product-icon">📊</div>
+                <h1>A股财报速读工具</h1>
+                <p class="product-desc">3分钟读懂一份财报，专业风险提示，投资决策利器</p>
+                <div class="price">$49</div>
+            </div>
+
+            <div class="product-sections">
+                <!-- 产品介绍 -->
+                <div class="detail-section">
+                    <h2>产品介绍</h2>
+                    <p>这是一套专为投资者设计的 AI 驱动财报分析工具。由资深分析师和金融律师共同打造，帮助您快速提取财报关键信息，识别潜在风险，做出更明智的投资决策。</p>
+                    <ul>
+                        <li>📝 精心设计的 Prompt 模板，可直接用于 ChatGPT、Claude 等 AI 工具</li>
+                        <li>📊 3 份完整示例报告，展示如何分析不同类型的公司</li>
+                        <li>⚠️ 自动风险识别清单，标注需要重点关注的财务指标</li>
+                        <li>📈 投资要点总结，快速了解公司财务状况</li>
+                        <li>🔍 同行业对比参考，评估公司在行业中的位置</li>
+                    </ul>
+                </div>
+
+                <!-- 使用方法 -->
+                <div class="detail-section">
+                    <h2>使用方法</h2>
+                    <p>只需将模板复制到您常用的 AI 工具中，然后粘贴财报内容即可生成专业分析报告。</p>
+                    <div class="prompt-box">
+                        <h4>Prompt 模板示例</h4>
+                        <pre>请分析以下A股财报，重点关注：
+1. 营收增长趋势和盈利能力
+2. 资产负债结构和偿债能力
+3. 现金流状况
+4. 潜在风险因素
+5. 投资价值评估
+
+请用简洁易懂的语言总结，并给出风险评级（低/中/高）。
+
+[在此粘贴财报内容或关键财务数据]</pre>
+                    </div>
+                </div>
+
+                <!-- 包含内容 -->
+                <div class="detail-section">
+                    <h2>包含内容</h2>
+                    <ul>
+                        <li>✅ 5 个专业 Prompt 模板（营收分析、风险评估、估值分析等）</li>
+                        <li>✅ 3 份完整示例报告（制造业、科技公司、金融行业）</li>
+                        <li>✅ 财务指标速查表</li>
+                        <li>✅ 风险提示清单</li>
+                        <li>✅ 使用教程视频</li>
+                        <li>✅ 后续免费更新</li>
+                    </ul>
+                </div>
+
+                <!-- 适用人群 -->
+                <div class="detail-section">
+                    <h2>适用人群</h2>
+                    <ul>
+                        <li>👨‍💼 个人投资者 - 快速筛选和评估投资标的</li>
+                        <li>📊 分析师 - 提升财报分析效率</li>
+                        <li>🏢 企业管理者 - 了解竞争对手财务状况</li>
+                        <li>📚 金融学生 - 学习财报分析方法</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 购买区域 -->
+    <section class="buy-section">
+        <div class="container">
+            <h2>立即提升您的投资决策效率</h2>
+            <p>专业工具，助力您做出更明智的投资选择</p>
+            <button class="btn btn-primary btn-large" onclick="selectPlan('basic')">立即购买 - $49</button>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-icon">⚖️</span>
+                        <span class="logo-text">法律投资智库</span>
+                    </div>
+                    <p>专业律师 + 资深投资者的双重智慧结晶</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>产品</h4>
+                        <ul>
+                            <li><a href="stock-report.html">财报速读工具</a></li>
+                            <li><a href="contract-kit.html">合同模板包</a></li>
+                            <li><a href="community.html">法律投资社群</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>资源</h4>
+                        <ul>
+                            <li><a href="../index.html#pricing">定价</a></li>
+                            <li><a href="../index.html#faq">FAQ</a></li>
+                            <li><a href="../index.html#contact">联系我们</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>法律</h4>
+                        <ul>
+                            <li><a href="#">服务条款</a></li>
+                            <li><a href="#">隐私政策</a></li>
+                            <li><a href="#">退款政策</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 法律投资智库. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 支付模态框 -->
+    <div class="modal" id="paymentModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">&times;</button>
+            <h3>选择支付方式</h3>
+            <p id="selectedPlan">您选择的方案：</p>
+            <div class="payment-options">
+                <button class="payment-btn" onclick="processPayment('stripe')">
+                    <span class="payment-icon">💳</span>
+                    <span>Stripe 信用卡</span>
+                </button>
+                <button class="payment-btn" onclick="processPayment('alipay')">
+                    <span class="payment-icon">🅰️</span>
+                    <span>支付宝</span>
+                </button>
+                <button class="payment-btn" onclick="processPayment('gumroad')">
+                    <span class="payment-icon">🛒</span>
+                    <span>Gumroad</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="../script.js"></script>
+</body>
+</html>
